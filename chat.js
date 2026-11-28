@@ -336,7 +336,7 @@ function answer(ids, question, withOpener = true, lead = '') {
   const searched = ids.some(id => SEARCHED_INTENTS.includes(id));
 
   const produce = async (look, message) => {
-    const wording = () => lead + ids.map(id => variant(ANSWERS[id][look] || ANSWERS[id].orbit, message)).join('\n\n');
+    const wording = () => lead + ids.map(id => variant(ANSWERS[id][look] || ANSWERS[id].orbit, message, `${look}:${id}`)).join('\n\n');
 
     // Orbit just answers. No network drama, no free plan, no "great question".
     if (look === 'orbit') return first === 'contact' ? FLOW.askName.orbit() : wording();
@@ -378,9 +378,25 @@ function answer(ids, question, withOpener = true, lead = '') {
 }
 
 // Another version of the same answer, never the same one twice in a row.
-function variant(options, message) {
-  let index = Math.floor(Math.random() * options.length);
-  if (options.length > 1 && index === message.lastIndex) index = (index + 1) % options.length;
+// Answers with several wordings use each one before repeating any, even across messages:
+// ask again and you get it said differently, like a person would. "Surprise me" works through
+// every fun fact before the first one comes back.
+const unusedWordings = new Map();
+const lastWording = new Map();
+
+function variant(options, message, key = null) {
+  if (!key) {
+    let index = Math.floor(Math.random() * options.length);
+    if (options.length > 1 && index === message.lastIndex) index = (index + 1) % options.length;
+    message.lastIndex = index;
+    return options[index];
+  }
+  let unused = unusedWordings.get(key);
+  // A fresh round never opens with the wording that closed the last one.
+  if (!unused?.length) unused = options.map((_, i) => i).filter(i => options.length < 2 || i !== lastWording.get(key));
+  const index = unused.splice(Math.floor(Math.random() * unused.length), 1)[0];
+  unusedWordings.set(key, unused);
+  lastWording.set(key, index);
   message.lastIndex = index;
   return options[index];
 }
@@ -697,7 +713,9 @@ async function reply({ ids, lead = '', miss = false, message = '' }, question, w
   if (intent === 'contact') form = { ...emptyForm(), step: 'name', message };
 
   // Orbit owns up when it has nothing new to say. The parodies repeat themselves with a straight face.
-  const repeated = look === 'orbit' && ids.length === 1 && memory.told[intent] && (SEARCHED_INTENTS.includes(intent) || ANSWERS[intent].plain);
+  // With a second wording available it just says it differently, no "as I said".
+  const repeated = look === 'orbit' && ids.length === 1 && memory.told[intent] && ANSWERS[intent].orbit.length < 2
+    && (SEARCHED_INTENTS.includes(intent) || ANSWERS[intent].plain);
   if (miss) lead = pick(MISS_LEADS);
   else if (repeated && !lead) lead = pick(REPEAT_LEADS);
 

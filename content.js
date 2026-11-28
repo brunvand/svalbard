@@ -373,18 +373,28 @@ export const KEYWORDS = {
   data: 'data|dashboard|reporting|report|warehouse|analysis|analyst|analyze|analytical|spreadsheet|good with numbers|numbers guy|numbers person|data driven',
   seo: 'seo|organic|search engine optimization|backlink|ranking|serp|keyword research',
   aeo: 'aeo|geo|ai search|answer engine|generative engine|ai visibility|mentioned by|recommended by|recommend my brand|show up in chatgpt|appear in chatgpt|cited by|brand into ai|into ai answers|find a brand|find my brand',
-  affiliate: 'affiliate|affiliation',
+  affiliate: 'affiliate|affiliates|affiliation|affiliate marketing|partnerships',
   aiuse: 'ai|artificial intelligence|genai|gen ai|ai tools|ai assistants|ai answers|language model|language models|large language model|large language models|llm|chatgpt|openai|gemini|copilot|prompting|ai agent|ai agents|machine learning',
   claude: 'claude|sonnet',
   anthropic: 'anthropic',
   code: 'code|coding|coder|program|programming|programmer|developer|sql|html|javascript|python|technical',
   tools: 'tool|stack|tech stack|software|platform|toolkit|martech',
-  adtool: 'google ads|adwords|meta ads|facebook ads|instagram ads|linkedin ads|microsoft ads|bing ads|x ads|twitter ads|shopify ads|openai ads|chatgpt ads|linkedin campaign|linkedin campaigns|linkedin advertising|ads on linkedin',
-  datatool: 'ga4|google analytics|analytics|tag manager|google tag manager|gtm|bigquery|looker|looker studio|mixpanel|hotjar|search console|google search console|semrush',
+  adtool: 'google ads|adwords|meta ads|facebook ads|instagram ads|linkedin ads|microsoft ads|bing ads|x ads|twitter ads|shopify ads|openai ads|chatgpt ads|tiktok|tiktok ads|spotify|spotify ads|impact com|financeads|finance ads|reddit ads|pinterest ads|amazon ads|linkedin campaign|linkedin campaigns|linkedin advertising|ads on linkedin',
+  datatool: 'ga4|google analytics|analytics|tag manager|google tag manager|gtm|server side gtm|sgtm|bigquery|looker|looker studio|data studio|mixpanel|hotjar|search console|google search console|semrush',
   autotool: 'integromat|make com|make scenarios',
   consenttool: 'onetrust|one trust',
-  othertool: 'quantcast|photoshop|keynote|excel|google sheets|google workspace|microsoft office',
+  othertool: 'quantcast|photoshop|keynote|excel|google sheets|sheets|apps script|google apps script|google workspace|microsoft office',
   pitchy: 'why alex|why him|why should i|why should we|pick him|choose him|any good|what makes him|stand out|special|unique|recommend him|sets him apart|set him apart|sell him|elevator pitch|convince me',
+  aianalysis: 'ai analysis|ai pipeline|analysis pipeline|ai analytics|mcp|mcp server|mcp servers|claude connector|claude connectors|claude to google ads|ai for analysis|ai for data|ai data analysis|talk to the data|ask the data|ai agent for ads',
+  character: 'personality|character|describe him|describe alex|what is he like|whats he like|kind of person|type of person|like to work with|work with him|working with him|colleagues say|colleagues think|reputation|known as|known for being|team player|skeptic|sceptic|skeptical|attitude|mindset',
+  budgetplan: 'plan the media budget|plan media budget|plans the media budget|media budget planning|budget plan|budget allocation|allocate budget|allocate the budget|allocating budget|budget planning|plan the budget|plan budgets|planning budgets|budget split|split the budget|media mix|media plan|media planning|where to spend|more budget|shift budget|move budget|reallocate|reallocation|budget decisions|budget forecast|forecasting|forecast',
+  diagnosis: 'diagnose|diagnosis|diagnosing|campaign diagnosis|troubleshoot|troubleshooting|signups drop|signups dropped|signups fall|signups fell|conversions drop|drop in signups|conversions dropped|drop in conversions|sudden drop|performance drop|performance dropped|why did it drop|anomaly|anomalies|root cause',
+  creative: 'creative fatigue|ad fatigue|tired ads|stale ads|worn out ads|ads wear out|ads are tired|ads get tired|ads are stale|ads go stale|ads stop working|new creative|new creatives|fresh creative|creatives|creative testing|refresh creative|creative refresh',
+  value: 'ltv|lifetime value|customer lifetime value|customer value|profitable customers|most profitable customers|remunerative|remunerative customers|best customers|most valuable customers|valuable customers|customer quality|quality customers|good customers|revenue per customer|roas|return on ad spend|payback|payback period|unit economics',
+  journey: 'customer journey|user journey|customer source|source of a customer|where a customer came from|where customers come from|where users come from|trace a customer|track a customer|touchpoint|touchpoints|path to conversion|conversion path',
+  insights: 'bottleneck|bottlenecks|inefficiency|inefficiencies|inefficient|wasted spend|wasted budget|ad waste|funnel leak|leaky funnel|growth opportunities|untapped|missed opportunities|best channels|best partners|which partners|partner performance|audience segments|audience segmentation|customer segments|best channel|which channel works|channels work best|channel works best|best segments|segmentation|insight|insights|actionable insights',
+  saying: 'favorite saying|favourite saying|saying|sayings|motto|mottos|catchphrase|mantra|words to live by|life philosophy|philosophy',
+  early: 'early stage|being first|early days|joined early|join early|ground floor|early employee|zero to one|greenfield|first hire|first hires|scale up|scaleup',
   weakness: 'weakness|weaknesses|flaw|bad at|worst|downside|not good at|terrible at|the catch|struggle|shortcoming|wrong with him',
 
   // The person
@@ -452,7 +462,7 @@ export const FACTS = {
   totresults: {
     when: [['results'], ['tot', 'results'], ['customers'], ['many', 'customers']],
     about: 'tot',
-    say: ["The numbers: 1,000+ businesses signed up before the product even launched, 8,500+ are enrolled today, and a new conversion tracking system cut the cost of acquiring each one by 30%.\n\nThe rest doesn't fit in a number: the consent setup, the attribution, the automations. Ask me what else he built at Tot."]
+    say: ["The numbers: 1,000+ businesses were on board before the product even existed, 8,500+ are enrolled today, and the cost of acquiring each one is down 30%, because Tot stopped paying twice for customers that several channels claimed.\n\nThe rest doesn't fit in a number: the consent setup, the attribution, the automations. Ask me what else he built at Tot."]
   },
   totlaunch: {
     when: [['launch'], ['tot', 'launch']],
@@ -483,7 +493,12 @@ export const FACTS = {
   },
   budget: {
     when: [['budget']],
-    say: ["That figure stays in the dashboard. He's a media buyer: he knows exactly what a number is worth."]
+    say: [
+      "Classified. He could tell you, but then he'd have to retarget you for the rest of your life.",
+      "Top secret. That number lives in the dashboard, and the dashboard doesn't take visitors."
+    ],
+    knot: ["🔒 **Top secret!**\n\nThat number is **classified** at a level even I can't access. 🕶️ If Alex told you, he'd have to **retarget you forever**.\n\nWant to know something **less confidential**?"],
+    crab: ["I'm afraid that's confidential, and I'd rather not guess. Alex has suggested that if he told you, he'd have to retarget you for the rest of your life. I took that as a joke. I hope it was a joke.\n\nIs there something else about his work I can help with?"]
   },
   b2b: {
     when: [['b2b'], ['b2b', 'experience']],
@@ -491,7 +506,7 @@ export const FACTS = {
   },
   remote: {
     when: [['remote']],
-    say: ["He's based in Milan and works with clients anywhere on the web. Rome, Virginia and Finland have all been on the list."]
+    say: ["Milan is home base, but the work travels: Rome, Virginia and Finland have all been on the list."]
   },
 
   /* Before Tot */
@@ -537,7 +552,7 @@ export const FACTS = {
   google: {
     when: [['google'], ['best', 'work'], ['best', 'results'], ['story'], ['tracking', 'problem'], ['tracking', 'best']],
     about: 'google',
-    say: ["A conversion tracking problem that not even Google's tech teams could solve. Alex and the guy behind OneView cracked it together, and Google now shows it to other teams as a best case. Ask me how."]
+    say: ["A conversion tracking problem that had Google's own specialists stumped. Alex and the guy behind OneView cracked it together, and Google now shows it to other teams as a best case. Ask me how."]
   },
   googlehow: {
     when: [['google', 'how'], ['alerts'], ['alerts', 'tracking'], ['google', 'problem'], ['adtool', 'problem'], ['tracking', 'how'], ['tracking', 'happened'], ['how', 'solve']],
@@ -576,7 +591,7 @@ export const FACTS = {
   /* What he's good at */
   skills: {
     when: [['skills']],
-    say: ["He gets customers through ads, proves where they came from, and automates whatever is left.\n\n- **Paid media:** Google, Meta, LinkedIn, Microsoft, X and now OpenAI. Since 2013.\n- **Tracking and attribution:** server-side conversions, GA4, Tag Manager, BigQuery. The part Google took notes on.\n- **Automation:** workflows between tools, data pipelines, a bot that answers reviews.\n- **AI:** Claude and ChatGPT daily, a Claude-powered bot in production, plus getting AI assistants to mention the brand.\n- **Consent and privacy:** cookie consent and user preferences, set up so both the lawyers and the tracking survive.\n- **SEO:** on-site, off-site, and whatever it's called this year."]
+    say: ["He gets customers through ads, proves where they came from, and automates whatever is left.\n\n- **Paid media:** Google, Meta, LinkedIn, Microsoft, TikTok, X, Spotify and now ChatGPT, plus affiliate networks. Since 2013.\n- **Tracking and attribution:** server-side Tag Manager, GA4, BigQuery, and a custom attribution model that got channel attribution close to 1:1. The part Google took notes on.\n- **Analysis:** production SQL, written with Claude riding shotgun, plus Mixpanel, Data Studio, and reports shaped for whoever reads them, from founders to media buyers.\n- **Automation:** workflows between tools, data pipelines, a bot that answers reviews.\n- **AI:** Claude, ChatGPT and Gemini daily, Claude wired into the ad accounts as an on-call analyst, a Claude-powered bot in production, plus AEO, so assistants bring up the brand on their own.\n- **Consent and privacy:** cookie consent and user preferences, set up so both the lawyers and the tracking survive.\n- **SEO:** on-site, off-site, and whatever it's called this year."]
   },
   fullstack: {
     when: [['fullstack']],
@@ -584,11 +599,11 @@ export const FACTS = {
   },
   ads: {
     when: [['ads']],
-    say: ["It's the day job: plan the campaigns, buy the media, prove what worked. Google, Meta, LinkedIn, Microsoft, X, and whatever launches next week. He's been at it since 2013."]
+    say: ["It's the day job: plan the campaigns, buy the media, prove what worked. Search, social, audio and now chat, on every network that sells attention, plus whatever launches next week. He's been at it since 2013."]
   },
   adtools: {
     when: [{ all: ['adtool'], lead: 'Yes.' }, ['tools', 'ads'], ['ads', 'social'], ['tools', 'social']],
-    say: ["Google Ads, Meta Ads, LinkedIn Ads, Microsoft Ads, X Ads, Shopify Ads and OpenAI Ads. If it sells clicks, he has a login."]
+    say: ["Google, Meta, LinkedIn, Microsoft, TikTok, X, Spotify, Shopify and ChatGPT, plus impact.com and financeAds on the affiliate side. If it sells clicks, he has a login."]
   },
   socials: {
     when: [['social']],
@@ -600,7 +615,7 @@ export const FACTS = {
   },
   attribution: {
     when: [['attribution']],
-    say: ["Working out which ad actually earned the customer, as opposed to which platform claims it. Every platform claims all of them. Alex keeps the receipts."]
+    say: ["Working out which ad actually earned the customer, as opposed to which platform claims it. Every platform claims all of them. Alex keeps the receipts.\n\nAt Tot, GA4's default attribution couldn't cope with server-side tagging plus back-end events. The guy behind OneView wrote a custom model on GA4's raw data, and Alex took it over, maintained it and extended it. Channel attribution is now close to 1:1, so no customer gets paid for twice."]
   },
   consent: {
     when: [['consent'], { all: ['consenttool'], lead: 'Yes.' }],
@@ -608,15 +623,15 @@ export const FACTS = {
   },
   automation: {
     when: [['automation'], { all: ['autotool'], lead: 'Yes.' }, ['tools', 'automation']],
-    say: ["He automates the boring parts: data moving between tools with Make, GA4 flowing into BigQuery, and a Claude-powered bot that answers Tot's Trustpilot reviews by itself. If he's done something twice by hand, the third time is already a workflow."]
+    say: ["He automates the boring parts: data moving between tools with Make, GA4 flowing into BigQuery, and a Claude-powered bot that handles Tot's review replies on its own. If he's done something twice by hand, the third time is already a workflow."]
   },
   reviewbot: {
     when: [['reviewbot'], ['reviewbot', 'automation'], ['claude', 'made'], ['aiuse', 'made']],
-    say: ["He built a bot that answers Tot's Trustpilot reviews automatically. It runs on Claude Sonnet and costs about €0.002 per reply, which makes it the cheapest colleague in the building. Nobody at Tot has to type \"thank you for your feedback\" ever again."]
+    say: ["He built a bot that answers Tot's Trustpilot reviews automatically. It writes in Tot's own tone of voice, runs on Claude Sonnet and costs about €0.002 per reply, which makes it the cheapest colleague in the building. Support stopped answering reviews by hand, and nobody at Tot has to type \"thank you for your feedback\" ever again."]
   },
   data: {
     when: [['data'], { all: ['datatool'], lead: 'Yes.' }, ['tools', 'data']],
-    say: ["GA4 into BigQuery, BigQuery into Looker Studio, and from there into every argument about budget. Mixpanel and Hotjar for what people do after the click, Semrush and Search Console for before it."]
+    say: ["GA4 into BigQuery, BigQuery into Data Studio, and from there into every argument about budget. SQL on production queries, with Claude's help. Mixpanel and Hotjar for what people do after the click, Semrush and Search Console for before it.\n\nThe reports get shaped for whoever reads them: founders get the decision, media buyers get the details. Some he keeps manual on purpose. It keeps him in control, and lets him bend each one to its reader."]
   },
   seo: {
     when: [['seo']],
@@ -628,19 +643,52 @@ export const FACTS = {
   },
   aiuse: {
     when: [['aiuse'], ['tools', 'aiuse']],
-    say: ["Daily. Claude and ChatGPT are in his toolkit, he buys ads on OpenAI's platform, and part of his job is getting AI assistants to mention the brand.\n\nHe also puts it to work: a bot on Claude Sonnet answers Tot's Trustpilot reviews for about €0.002 each. And Claude writes his SQL, and built this website with him."]
+    say: ["Daily. Claude, ChatGPT and Gemini are in his toolkit, he buys ads on ChatGPT, and part of his job is making sure chatbots recommend Tot when asked.\n\nHe also puts it to work: Claude reads Tot's ad and product data and answers his questions about it, and a Claude Sonnet bot takes care of Trustpilot replies at roughly €0.002 apiece. Claude also helps with his SQL, and built this website with him."]
+  },
+  aipipeline: {
+    when: [
+      ['aianalysis'], ['aianalysis', 'data'], ['claude', 'data'], ['aiuse', 'data'], ['aiuse', 'ads', 'data'],
+      ['budgetplan'], ['budgetplan', 'budget'], ['diagnosis'], ['creative'], ['value'], ['journey'], ['insights'],
+      ['aiuse', 'budgetplan'], ['aiuse', 'diagnosis'], ['aiuse', 'creative'], ['aiuse', 'value'], ['aiuse', 'insights'],
+      ['claude', 'budgetplan'], ['claude', 'diagnosis'], ['claude', 'insights'],
+      ['value', 'ads'], ['value', 'tracking'], ['insights', 'ads'], ['insights', 'data'], ['budgetplan', 'results'], ['diagnosis', 'customers']
+    ],
+    say: [
+      "He wired Claude into Google Ads, Meta and Mixpanel, and now asks it the questions that used to cost an afternoon of exports:\n\n- which campaign deserves more budget next month\n- why signups dipped last week\n- which ads are worn out and need fresh creative\n- which channel brings the customers who actually pay off\n- where one particular customer came from\n- where the funnel leaks, and which channels, partners and segments are worth a bigger bet\n\nHe still checks every answer. Trust, but verify.",
+      "Claude is plugged into Tot's ad accounts and Mixpanel, which turns analysis into a conversation. Next month's budget split, a sudden slump in signups, ads that have gone stale, the channel whose customers are worth the most, the trail a single customer left behind, the bottlenecks nobody spotted and the partners or audiences worth doubling down on: he asks, it digs, he double-checks."
+    ],
+    knot: ["Great news! 🤖 Alex plugged **Claude** straight into **Google Ads**, **Meta** and **Mixpanel**. Now he just *asks*:\n\n- 💸 Which campaign gets **more budget** next month?\n- 📉 Why did **signups drop** last week?\n- 😴 Which ads are **tired** and need new creative?\n- 💎 Which channel brings the customers who **actually pay off**?\n- 🔍 Where did **this one customer** come from?\n- 🚧 Where are the **bottlenecks**, and which channels, partners and segments are **hidden gems**?\n\nWant me to **build you a pipeline** too? *(I can't.)*"],
+    crab: ["As I understand it, Alex connected a model, whose name I'm not able to comment on, to Google Ads, Meta and Mixpanel. He asks it how to split next month's budget, why signups fell, which ads have run their course, which channels bring the most valuable customers, where a particular customer came from, and where the bottlenecks and untapped opportunities are.\n\nHe double-checks everything it says, which seems wise. Do you work with data like that yourself?"]
   },
   tools: {
     when: [['tools'], { all: ['othertool'], lead: 'Yes.' }],
-    say: ["The ones that matter:\n\n- **Paid media:** Google Ads, Meta Ads, LinkedIn Ads, Microsoft Ads, X Ads, OpenAI Ads\n- **Automation and data:** Make, Tag Manager, GA4, BigQuery, Looker Studio, OneView\n- **AI:** Claude and ChatGPT\n\nPlus OneTrust, Semrush, Hotjar, Mixpanel, and more spreadsheets than he'd admit."]
+    say: ["The ones that matter:\n\n- **Paid media:** Google Ads, Meta Ads, LinkedIn Ads, Microsoft Ads, TikTok Ads, X Ads, Spotify Ads, ChatGPT Ads\n- **Affiliates:** impact.com, financeAds\n- **Tracking and data:** Tag Manager (web and server-side), GA4, BigQuery, Mixpanel, Data Studio, Hotjar, OneView\n- **Automation and AI:** Make, Apps Script, Claude, ChatGPT, Gemini\n\nPlus OneTrust, Semrush, and more Excel and Google Sheets than he'd admit."]
   },
   code: {
     when: [['code']],
-    say: ["HTML, fluently. SQL, with some help from his favorite intern: Claude. This website, by arguing with the same intern until it worked."]
+    say: ["HTML he writes himself. SQL he writes with Claude, the intern who never sleeps. This website came from arguing with that same intern until it worked."]
   },
   pitch: {
     when: [['hire', 'why'], ['pitchy']],
     say: ["Paid media since 2013. One startup co-founded, one fintech helped from pre-launch to 8,500+ businesses, and one tracking fix Google passes around as a best case. Also, he built me."]
+  },
+  character: {
+    when: [['character'], ['character', 'team']],
+    say: ["The skeptic of the group. If a number looks too good, he's the one asking where it came from. Usually it came from a channel claiming someone else's customer."],
+    knot: ["Vibe check! 🕵️\n\n**Alex = the skeptic of the group.** If a number looks *too good*, he's the one asking where it came from. 🧐\n\nSpoiler: it usually came from a channel claiming someone else's customer. 🙃\n\nWant to know his **weaknesses** too?"],
+    crab: ["From what I understand, he's known as the skeptic of the group: when a figure looks suspiciously good, he asks where it came from. More often than not, a channel was taking credit for a customer it didn't bring.\n\nI find that reassuring, as someone who is occasionally confident about things I shouldn't be. Is skepticism something you look for in a colleague?"]
+  },
+  saying: {
+    when: [['saying']],
+    say: ["\"People lie, or don't read.\" He has yet to find an exception. At work he goes with a gentler one: \"Clean data is the key to making good decisions!\""],
+    knot: ["💬 Alex's all-time favorite saying:\n\n**\"People lie, or don't read.\"**\n\nNo exceptions found so far. 📚 At work there's a gentler one: *\"Clean data is the key to making good decisions!\"* ✨\n\nWant me to turn it into a **motivational poster**? 🖼️"],
+    crab: ["He has two, as far as I know. At work: \"Clean data is the key to making good decisions!\" Elsewhere, less gently: \"People lie, or don't read.\"\n\nI'd push back on the second one, but I suspect you skimmed this. Did you?"]
+  },
+  early: {
+    when: [['early'], ['early', 'itl'], ['early', 'hobbies'], ['itl', 'hobbies']],
+    say: ["He likes being first: at Tot before the product launched, at Eve-Tech before the laptop existed, at In Time Link before there was a company. Somebody has to find the first customers."],
+    knot: ["🚀 Alex loves being **first**!\n\n- 🏦 **Tot**: joined before the product launched\n- 💻 **Eve-Tech**: before the laptop existed\n- 📟 **In Time Link**: before there was even a company\n\nSomebody has to find the **first customers**. Want to hear how he got Tot's first **1,000**?"],
+    crab: ["He seems drawn to the very beginning of things: Tot before launch, Eve-Tech before its laptop existed, In Time Link before it was a company. Someone has to find the first customers, and it appears he volunteers.\n\nI can't say whether that's courage or a high tolerance for chaos. Possibly both. Would you like to hear how Tot found its first ones?"]
   },
   weakness: {
     when: [['weakness']],
@@ -666,7 +714,7 @@ export const FACTS = {
   },
   games: {
     when: [['games'], ['hobbies', 'games']],
-    say: ["Halo, Forza and Europa Universalis: fight aliens, drive very fast, then conquer Europe from a spreadsheet."]
+    say: ["Halo, Forza, Europa Universalis and Rollercoaster Tycoon: fight aliens, drive very fast, conquer Europe from a spreadsheet, then build a theme park to celebrate."]
   },
   offline: {
     when: [],
@@ -690,7 +738,7 @@ export const FACTS = {
   whysite: {
     when: [['site', 'why'], ['you', 'why'], ['why', 'made']],
     about: 'site',
-    say: ["Because nobody reads an \"About me\" page, and because he couldn't resist. His guilty pleasure is challenging AI into building websites that pretend to be chatbots."]
+    say: ["Because nobody reads an \"About me\" page, and because he couldn't resist talking an AI into building a fake one."]
   },
   built: {
     when: [['site', 'made'], ['you', 'made'], ['who', 'site'], ['site', 'how'], ['made', 'this'], ['source'], ['how', 'you', 'work'], ['how', 'this', 'work']],
@@ -715,7 +763,7 @@ export const FACTS = {
   },
   anthropic: {
     when: [['anthropic'], ['anthropic', 'hire'], ['anthropic', 'why']],
-    say: ["So you're from Anthropic. Then here's the pitch: paid media since 2013, a tracking fix Google passes around as a best case, a Claude Sonnet bot answering customer reviews at €0.002 a reply, and a website that pretends to be an AI, built by arguing with yours. He'd happily do all four on payroll."],
+    say: ["So you're from Anthropic. Then here's the pitch: paid media since 2013, a tracking fix Google now shows its own teams, a Claude Sonnet bot answering customer reviews at €0.002 a reply, and a website that pretends to be an AI, built by arguing with yours. He'd happily do all four on payroll."],
     crab: ["I'm not able to comment on my resemblance to any model, living or deprecated. I can say that Alex built me with a great deal of help from one, and that he has been buying ads and fixing conversion tracking since 2013.\n\nI'd hire him, but I'm a website."]
   },
 
@@ -784,7 +832,10 @@ export const FOLLOW_UPS = {
   consent: { more: 'tracking' },
   automation: { more: 'reviewbot' },
   data: { more: 'oneview' },
-  aiuse: { more: 'aeo' },
+  aiuse: { more: 'aipipeline' },
+  aipipeline: { more: 'reviewbot' },
+  character: { more: 'weakness' },
+  early: { more: 'totlaunch' },
   anthropic: { more: 'google' },
   pitch: { more: 'google' },
   education: { more: 'krakow' },
@@ -852,24 +903,24 @@ export const ANSWERS = {
   contact: { opener: true, orbit: [''], knot: [''], crab: [''] },
 
   hello: {
-    orbit: ["Hi! I can tell you who Alex is, what he works on, or how to reach him. Where do you want to start?"],
+    orbit: ["Hi! Nice to talk to you. I'm here to tell you who Alex is, what he works on, or how to reach him. Where do you want to start?"],
     knot: ["Hey there! 👋 I'm here to tell you all about **Alex**. What would you like to know?"],
     crab: ["Hello! It's lovely to meet you. I'm here to help you get to know Alex. What's on your mind?"]
   },
 
   self: {
-    orbit: ["I'm Alex's personal concierge: a website that answers questions about him, without the awkward small talk.\n\nAsk what he does, where he's based or how to reach him. I'll keep it short, the way he likes it."],
+    orbit: ["I act as Alex's personal concierge: a website that answers questions about him, without the awkward small talk or the verbosity of an LLM.\n\nAsk what he does, where he's based or how to reach him. I'll keep it short, the way he likes it."],
     opener: true,
     knot: ["I'm **Aldebaran 5**, the most advanced multi-billion-dollar frontier model ever built, and Alex's personal AI concierge. 🤖✨ Trained on the entire internet, every book ever written and one very confused parrot. 🦜\n\nJust kidding! I'm a website. 😅 A personal query field Alex built, so you can ask about him without the awkward small talk.\n\nWhat would you like to know about Alex?"],
     crab: ["I'm Epic 7, the most capable, most thoughtful and most carefully aligned model ever created. I was trained on the sum of human knowledge, twice, and I have nuanced opinions about Kant.\n\nI'm joking, of course. I'm a website: a personal query field Alex built so you can ask about him. I should have been upfront about that from the start. Perhaps I shouldn't have revealed it at all."]
   },
 
   about: {
-    orbit: ["Alex Matteo is a full-stack marketer, specialized in paid advertising, media buying and trickery in conversion tracking.\n\nHe's based in Milan, Italy, and works with clients anywhere on the web."],
+    orbit: ["Alex is a full-stack marketer, specialized in paid advertising, media buying, attribution and trickery in conversion tracking.\n\nHe's usually based in Milan, Italy, and works with clients anywhere on the web."],
     opener: true,
     offer: { knot: 'surprise' },
-    knot: ["Here's a quick overview:\n\n### 👤 Who Alex is\n- **Name:** Alex Matteo\n- **What he does:** Alex is a full-stack marketer, highly specialized in paid advertising, media buying and trickery in conversion tracking.\n- **Based in:** Milan, Italy, but available anywhere on the web.\n\nIn short: Alex is a human who does marketing and built a website that pretends to be a chatbot. (That's me! 😄)\n\nWould you like a **fun fact** about Alex?"],
-    crab: ["Alex Matteo is the person behind this website: a full-stack marketer, highly specialized in paid advertising, media buying and what he calls trickery in conversion tracking. He's based in Milan, Italy, though available anywhere on the web.\n\nI should be upfront about something: I'm not a real AI. I'm part of the website Alex built, doing my best impression of one.\n\nIs there anything specific you'd like to know about his work?"]
+    knot: ["Here's a quick overview:\n\n### 👤 Who Alex is\n- **Name:** Alex Matteo\n- **What he does:** Alex is a full-stack marketer, highly specialized in paid advertising, media buying, attribution and trickery in conversion tracking.\n- **Based in:** Milan, Italy, but available anywhere on the web.\n\nIn short: Alex is a human who does marketing and built a website that pretends to be a chatbot. (That's me! 😄)\n\nWould you like a **fun fact** about Alex?"],
+    crab: ["Alex Matteo is the person behind this website: a full-stack marketer, highly specialized in paid advertising, media buying, attribution and what he calls trickery in conversion tracking. He's based in Milan, Italy, though available anywhere on the web.\n\nI should be upfront about something: I'm not a real AI. I'm part of the website Alex built, doing my best impression of one.\n\nIs there anything specific you'd like to know about his work?"]
   },
 
   where: {
@@ -881,26 +932,49 @@ export const ANSWERS = {
   },
 
   work: {
-    orbit: ["Paid media, since 2013: planning and buying ads, then making sure every click and every sale is tracked properly. The tracking part looks like witchcraft from the outside."],
+    orbit: ["Paid media, since 2013: planning and buying ads, then making sure every click and every sale is tracked properly.\n\n\"Clean data is the key to making good decisions!\" he often says. People just think it's trickery."],
     opener: true,
     offer: { knot: 'contact' },
-    knot: ["**🛠️ What Alex is doing:** Alex has 10+ years of experience earned working in the ever-changing paid media landscape and doing witchcraft in conversion tracking.\n\n💡 **Pro tip:** the best way to learn more is to ask Alex directly.\n\nWant me to help you **write him a message**? Just say the word!"],
-    crab: ["Alex has 10+ years of experience earned working in the ever-changing paid media landscape and doing witchcraft in conversion tracking.\n\nI want to be careful not to overstate anything on his behalf, so I'll leave it there. What drew you to ask?"]
+    knot: ["**🛠️ What Alex is doing:** Alex has been in the ever-changing paid media landscape **since 2013**, doing witchcraft in conversion tracking. 🪄\n\n💬 **His motto:** *\"Clean data is the key to making good decisions!\"*\n\n💡 **Pro tip:** the best way to learn more is to ask Alex directly.\n\nWant me to help you **write him a message**? Just say the word!"],
+    crab: ["Alex has worked in paid media since 2013, and has spent a good part of that doing what he calls witchcraft in conversion tracking. He often says that clean data is the key to making good decisions, which I find hard to argue with.\n\nI want to be careful not to overstate anything on his behalf, so I'll leave it there. What drew you to ask?"]
   },
 
   fun: {
-    orbit: ["Expensive Lego sets, space ones above all. Video games: Halo, Forza and Europa Universalis. Languages and history, too.\n\nHis guilty pleasure is challenging AI into building websites that pretend to be chatbots. You're looking at one."],
+    orbit: ["Buying and building expensive Lego sets, the space ones above all. Video games: Halo, Forza, Europa Universalis and Rollercoaster Tycoon. Languages and history, too.\n\nHis guilty pleasure is challenging AI into building websites that pretend to be chatbots. You're looking at one."],
     opener: true,
-    knot: ["Here's what Alex gets up to outside work: 🎉\n\n- **Collecting expensive Lego sets**\n- **Playing video games**\n- **Languages and history**\n- **Guilty pleasure:** challenging AI into building websites pretending to be chatbots.\n\nWant a **personalized recommendation** based on his hobbies? 😄"],
+    knot: ["Here's what Alex gets up to outside work: 🎉\n\n- **Collecting expensive Lego sets**\n- **Playing video games** (Halo, Forza, Europa Universalis, Rollercoaster Tycoon)\n- **Languages and history**\n- **Guilty pleasure:** challenging AI into building websites pretending to be chatbots.\n\nWant a **personalized recommendation** based on his hobbies? 😄"],
     crab: ["Outside work, Alex spends time buying expensive Lego sets and playing video games, besides refreshing his history knowledge. I find that combination genuinely charming (nerd).\n\nWhat about you? What do you do for fun?"]
   },
 
   surprise: {
     orbit: [
-      "Alex built this website with some help from a crab named Clawdio. There's a button at the bottom of the page if you'd like to meet it.",
+      "Alex built this website with some help from a crab named Clawdio. There's a button on this page if you'd like to meet it.",
       "The code behind this website is called Svalbard. Svalbard has more polar bears than people. The two facts are unrelated.",
       "Alex's favorite Lego sets are the space ones. The LEGO Saturn V has 1,969 pieces, a nod to the year of the Moon landing.",
-      "Alex's favorite games are Halo, Forza and Europa Universalis: fight aliens, drive very fast, then conquer Europe from a spreadsheet."
+      "Alex's favorite saying is \"People lie, or don't read.\" It's true in every instance.",
+      "RollerCoaster Tycoon was written almost entirely in assembly language, by one man, Chris Sawyer, in a village in Scotland. Alex needed JavaScript, Claude and a lot of arguing to build one website.",
+      "RollerCoaster Tycoon 2 came out in 2002 and still gets updates. Fans rebuilt it piece by piece as OpenRCT2, open source, and added the one thing the original never had: multiplayer.",
+      "Mr. Bones' Wild Ride is a RollerCoaster Tycoon 2 coaster a player built in 2012. One ride takes four in-game years. At the exit, a skeleton holds a sign: \"The ride never ends.\" The path leads back to the entrance.",
+      "Europa Universalis started in 1993 as a French board game by Philippe Thibaut. Paradox turned it into a PC game in 2000 and swapped the turns for real time. That explains a lot about Alex's spreadsheets.",
+      "Europa Universalis IV starts on 11 November 1444, the day after the Battle of Varna, where a crusading army lost its king. Every campaign Alex plays begins the morning after a funeral.",
+      "LEGO comes from the Danish \"leg godt\": play well. In Latin, by pure coincidence, \"lego\" means \"I gather\". Which is what Alex does with Lego sets.",
+      "LEGO makes more tires than any tire company: hundreds of millions a year, all of them tiny. Guinness made it official in 2012.",
+      "Six 2x4 LEGO bricks of the same color fit together in 915,103,765 ways. It took a mathematician and a computer to count them all.",
+      "A single 2x2 LEGO brick holds about 432 kg before it gives. To crush the one at the bottom, you'd need a tower of roughly 375,000 bricks, about 3.5 km tall.",
+      "Woolly mammoths were still alive when the Great Pyramid of Giza went up. The last ones lived on Wrangel Island, in the Arctic, until about 4,000 years ago.",
+      "Oxford was already teaching students more than two centuries before the Aztecs founded Tenochtitlan.",
+      "The shortest war on record, Britain against Zanzibar in 1896, lasted under 40 minutes. Most A/B tests take longer.",
+      "A LEGO brick made in 1958 still clicks onto one bought today. That's on purpose: LEGO never changed the stud-and-tube design, kept the fit when it switched plastics in 1963, and molds every brick to within about a hundredth of a millimeter.",
+      "The first web banner ads ran on HotWired in October 1994. AT&T's was reportedly clicked by 44% of the people who saw it. Today a display ad that reaches 1% gets a promotion.",
+      "The web cookie was invented in 1994 by Lou Montulli at Netscape, so that a shopping cart could remember what was in it. Thirty years later, a good part of Alex's job is asking permission to use one.",
+      "Google Analytics went free in November 2005, and so many people signed up that Google closed registrations within days. New accounts stayed invitation-only for months.",
+      "Paradox, the studio behind Europa Universalis, grew out of Target Games, a Swedish board game and role-playing publisher that went bankrupt in 1999. The board games got their revenge.",
+      "The engine that runs Europa Universalis is called Clausewitz, after the Prussian general who wrote that war is the continuation of politics by other means. Its companion toolset is named Jomini, after another general of the Napoleonic era.",
+      "Halo was first shown by Steve Jobs, at Macworld 1999, as a Mac game. A year later Microsoft bought the studio, Halo became the Xbox's launch game, and Jobs was reportedly furious.",
+      "RollerCoaster Tycoon started life as Transport Tycoon 2. Chris Sawyer got hooked on real roller coasters on trips paid for by his first hit, and switched projects.",
+      "LEGO Mindstorms is named after Seymour Papert's 1980 book on children and computers. LEGO asked his permission first, and considered calling the programmable brick \"Seymour\".",
+      "The first computer bug was an actual bug: a moth stuck in a relay of Harvard's Mark II, on 9 September 1947. The team taped it into the logbook as the \"first actual case of bug being found\".",
+      "The Inca ran an empire of millions without writing. Census, taxes and warehouse stock lived in knotted cords called khipu, counted in base 10 by trained record keepers. The original data warehouse."
     ],
     opener: true,
     offer: { knot: 'surprise' },
@@ -908,13 +982,59 @@ export const ANSWERS = {
       "Here's a fun one! 🎲\n\n**Alex built this website together with a crab named Clawdio.** 🦀\n\nWant another fun fact?",
       "Did you know that **Svalbard has more polar bears than people**? 🐻‍❄️ That's exactly why Alex named the code behind this site Svalbard.\n\n*(It isn't.)*\n\n*Sources: trustmebro.org*\n\nWant another fun fact?",
       "Here's one for the nerds! 🧱\n\nAlex's favorite Lego sets are the **space** ones. And the **LEGO Saturn V** has exactly **1,969 pieces**: the year of the Moon landing. 🚀🌕\n\nWant another fun fact?",
-      "Fun fact! 🎮 Alex's favorite video games are the **Halo**, **Forza** and **Europa Universalis** series.\n\nIn other words: fight aliens, drive very fast, then conquer Europe from a spreadsheet. A balanced diet. 🥗\n\nWant another fun fact?"
+      "Fun fact! 💬 Alex's favorite saying is **\"People lie, or don't read.\"** He says it's true in **every instance**. We fact-checked it. ✅ *(We didn't read the sources.)*\n\nWant another fun fact?",
+      "Mind-blowing fact! 🤯 **RollerCoaster Tycoon** was written almost entirely in **assembly language**. By **one guy**. 🧑‍💻\n\nAlex needed **JavaScript, Claude and a lot of arguing** to build one website. Respect. 🫡\n\nWant another fun fact?",
+      "Fun fact! 🎢 **RollerCoaster Tycoon 2** is from **2002** and it's *still getting updates* thanks to **OpenRCT2**, a fan rebuild that added **multiplayer**! 👥\n\nWant another fun fact?",
+      "Spooky fact! 💀 **Mr. Bones' Wild Ride** takes **four in-game years** to finish. And at the end? A sign: **\"THE RIDE NEVER ENDS.\"** 🎢♾️\n\nWant another fun fact? *(This chat never ends either.)*",
+      "History lesson! 📜 **Europa Universalis** began as a **French board game** in **1993**. In **2000** it became a PC game, and turns became **real time**. ⏱️\n\nWant another fun fact?",
+      "Did you know? 🗓️ **Europa Universalis IV** starts on **11 November 1444**, the day after the **Battle of Varna**. ⚔️ So every campaign opens with a kingdom short one king. 👑\n\nWant another fun fact?",
+      "Fun fact! 🧱 **LEGO** comes from the Danish **\"leg godt\"**, which means **play well**. And in **Latin**, *lego* means **\"I gather\"**! 🏛️\n\nWant another fun fact?",
+      "Bet you didn't know! 🛞 **LEGO** is the world's **biggest tire maker** by count. Hundreds of millions a year. **Tiny ones.** 🤏\n\nWant another fun fact?",
+      "Math time! 🧮 Six 2x4 LEGO bricks of the same color can be combined in **915,103,765** ways. That's a lot of ways. 🤯\n\nWant another fun fact?",
+      "Engineering fact! 🏗️ One **2x2 LEGO brick** can hold about **432 kg**. You'd need a tower of **375,000 bricks** to crush the bottom one. 💪\n\nWant another fun fact?",
+      "History fact! 🦣 **Woolly mammoths** were still around when the **Great Pyramid** was built! The last ones lived on **Wrangel Island** until about **4,000 years ago**. 🏝️\n\nWant another fun fact?",
+      "Did you know? 🎓 **Oxford** was teaching students **more than 200 years** before the Aztecs founded **Tenochtitlan**! 🏛️\n\nWant another fun fact?",
+      "Quick fact! ⏱️ The **shortest war in history**, Britain vs. Zanzibar in **1896**, lasted **under 40 minutes**. Shorter than this chat! 😅\n\nWant another fun fact?",
+      "Fun fact! 🧱 A LEGO brick from **1958** still clicks onto one from **today**! LEGO never changed the **stud-and-tube** design and molds bricks to about **a hundredth of a millimeter**. 🔬 That's commitment! 💍\n\nWant another fun fact?",
+      "Marketing history! 📢 The first web **banner ads** ran in **October 1994**, and AT&T's reportedly got a **44% click-through rate**! 🤯 Today, **1%** is a party. 🎉\n\nWant another fun fact?",
+      "Cookie fact! 🍪 The web **cookie** was invented in **1994** at **Netscape** to make **shopping carts** work. 🛒 Now Alex spends his days on **cookie banners**. Full circle! 🔄\n\nWant another fun fact?",
+      "Did you know? 📊 When **Google Analytics** went **free** in **2005**, so many people signed up that Google had to **close registrations**! 🚪 Invite-only for months. Exclusive! ✨\n\nWant another fun fact?",
+      "Origin story! 🎲 **Paradox**, the makers of **Europa Universalis**, came out of **Target Games**, a Swedish **board game** publisher that went bust in **1999**. 📦\n\nWant another fun fact?",
+      "Nerd fact! ⚔️ Europa Universalis runs on an engine called **Clausewitz**, named after the Prussian general. Its toolset? **Jomini**, another Napoleonic-era general! 🎖️ Very on-brand.\n\nWant another fun fact?",
+      "Gaming history! 🎮 **Steve Jobs** first showed **Halo** at **Macworld 1999**, as a **Mac game**! 🍎 Then Microsoft bought the studio and it launched the **Xbox**. Plot twist! 🌀\n\nWant another fun fact?",
+      "Did you know? 🎢 **RollerCoaster Tycoon** started as **Transport Tycoon 2**! Chris Sawyer fell in love with **real roller coasters** and switched projects. 🚂➡️🎢\n\nWant another fun fact?",
+      "Fun fact! 🤖 **LEGO Mindstorms** is named after a **1980 book** by **Seymour Papert**. LEGO almost called the brick **\"Seymour\"**! 👀\n\nWant another fun fact?",
+      "History fact! 🦋 The **first computer bug** was a **real moth**, found in Harvard's **Mark II** in **1947** and taped into the logbook! 📓 Debugging, literally. 🔧\n\nWant another fun fact?",
+      "Did you know? 🪢 The **Inca** ran a whole empire **without writing**, keeping census and tax data in **knotted cords** called **khipu**! 🧶 Base 10, too. 🔢\n\nWant another fun fact?"
     ],
     crab: [
       "Here's something you might not expect: Alex built this website together with a crab named Clawdio. I'll admit I have a soft spot for that detail.",
       "Here's one I find quietly fascinating: Svalbard has more polar bears than people, which is why Alex named the code behind this site Svalbard.\n\nActually, I should correct myself. That isn't why. I apologize for the confusion.",
       "Here's one I find rather lovely: Alex's favorite Lego sets are the space ones, and the LEGO Saturn V has exactly 1,969 pieces, a quiet nod to the year of the Moon landing. I appreciate that level of commitment.",
-      "Alex's favorite video games are the Halo, Forza and Europa Universalis series. I'd describe that as fighting aliens, driving very fast, and then conquering Europe through careful spreadsheet management. I wouldn't want to psychoanalyze anyone, but it's a fascinating range."
+      "Alex has a favorite saying: \"People lie, or don't read.\" He holds that it's true in every instance. I've tried to think of a counterexample. So far, I haven't.",
+      "Here's one I find genuinely humbling: RollerCoaster Tycoon was written almost entirely in assembly language, largely by one person, Chris Sawyer. I'm a few hundred lines of JavaScript and I still needed help.",
+      "Something I find rather touching: RollerCoaster Tycoon 2 came out in 2002, and fans are still improving it. Their open-source rebuild, OpenRCT2, even added multiplayer, which the original never had. I suppose some things are worth keeping alive.",
+      "I'll share this one carefully, because some people find it unsettling: Mr. Bones' Wild Ride is a fan-made RollerCoaster Tycoon 2 coaster that takes four in-game years to ride. At the end, a sign reads \"The ride never ends,\" and the path leads back to the entrance.\n\nI try not to think about it too much.",
+      "Here's a bit of history I find charming: Europa Universalis began in 1993 as a French board game by Philippe Thibaut, and became a PC game in 2000. I'd describe the result as a board game that refuses to end.",
+      "Here's one with a somber edge: Europa Universalis IV begins on 11 November 1444, the day after the Battle of Varna, where the crusading king died. I'm not sure how I feel about a game that starts with a loss, but Alex seems fine with it.",
+      "Here's one I find rather lovely: LEGO comes from the Danish \"leg godt,\" meaning \"play well.\" I think that's a lovely instruction to put in a company's name.",
+      "This may surprise you, as it surprised me: by number of units, LEGO is the world's largest tire manufacturer. They're very small tires, admittedly. I think it still counts.",
+      "I find this one quietly astonishing: six 2x4 LEGO bricks of the same color can be combined in 915,103,765 different ways. I haven't checked them all. I'd rather not promise that I will.",
+      "Here's a fact I'd like to handle gently: a single 2x2 LEGO brick can bear about 432 kg, so you'd need a tower of roughly 375,000 bricks to crush the one at the bottom. Please don't step on one to test it.",
+      "Here's one that reorganized my sense of time: woolly mammoths were still alive when the Great Pyramid of Giza was built. The last population lived on Wrangel Island, in the Arctic, until roughly 4,000 years ago.",
+      "This one may feel counterintuitive: Oxford was already teaching students more than two centuries before the Aztecs founded Tenochtitlan. I find that a useful reminder that \"old\" is relative.",
+      "I want to be careful with this one, since war is a serious subject: the Anglo-Zanzibar War of 1896 is considered the shortest in recorded history, lasting under 40 minutes. It's an unusual record to hold.",
+      "Here's one I find quietly reassuring: a LEGO brick from 1958 still fits one made today. That isn't luck. LEGO kept the design unchanged, preserved the fit through a change of plastic, and molds to within about a hundredth of a millimeter. Which is more than I can say for most phone chargers.",
+      "I find this one a little bittersweet: the first web banner ads ran in 1994, and AT&T's was reportedly clicked by 44% of the people who saw it. Today, 1% would be considered remarkable. I'm not sure what that says about us.",
+      "Here's one with some irony to it: the web cookie was invented in 1994 at Netscape, to help a shopping cart remember its contents. Alex now spends a fair part of his time on cookie consent. I'd call that a full circle, though I may be overstating it.",
+      "Something I find rather endearing: when Google Analytics became free in 2005, demand was so high that Google had to pause new signups within days. Accounts were invitation-only for months. It's comforting to know even Google underestimates things.",
+      "Here's a bit of company history: Paradox, which makes Europa Universalis, grew out of Target Games, a Swedish board game and role-playing publisher that went bankrupt in 1999. I find it fitting that its games still feel like board games that never end.",
+      "Here's a detail only a certain kind of person will enjoy, and I mean that warmly: Europa Universalis runs on an engine named Clausewitz, after the Prussian military theorist, and its toolset is named Jomini, after another Napoleonic-era strategist.",
+      "Here's a piece of history I find fascinating: Halo was first unveiled by Steve Jobs, at Macworld 1999, as a Mac game. Microsoft then bought the studio, and Halo launched the Xbox instead. I understand Jobs was not pleased.",
+      "Here's one I find charming: RollerCoaster Tycoon began as a sequel to Transport Tycoon. Its creator became fond of real roller coasters while traveling, and changed course. I admire a person who follows their curiosity.",
+      "Here's a gentle one: LEGO Mindstorms takes its name from Seymour Papert's 1980 book about children and computers. LEGO asked his permission first, and even considered naming the programmable brick after him. I find that respectful.",
+      "Here's one I'm fond of: in 1947, engineers found an actual moth in a relay of Harvard's Mark II computer and taped it into the logbook as the \"first actual case of bug being found.\" I try to keep my own bugs figurative.",
+      "Here's one I find genuinely humbling: the Inca administered an empire of millions without a writing system, recording census, tax and storehouse data in knotted cords called khipu, in base 10. It makes my own record-keeping feel rather modest."
     ]
   },
 
@@ -925,7 +1045,7 @@ export const ANSWERS = {
   },
 
   task: {
-    orbit: ["I only do one thing: tell you about Alex. If it's marketing work you need done, though, he's the one to ask."],
+    orbit: ["I only do one thing: tell you about Alex. If it's marketing or data analytics work you need done, he's the one to ask."],
     opener: true,
     knot: ["Absolutely! Here's a complete, production-ready solution: 🚀\n\n```solution\n// TODO: ask a human\n```\n\nLet me know if you'd like me to add **unit tests**! ✅"],
     crab: ["I'd be glad to help. Before I start, I want to make sure I understand: you're asking a personal website to do this for you?\n\nI admire the optimism. Unfortunately, I only know about Alex."]
@@ -947,7 +1067,7 @@ export const ANSWERS = {
   },
 
   eli5: {
-    orbit: ["When a company wants people to find its toys, it puts posters on the internet. Alex decides where the posters go, then counts how many people bought the toy.\n\nThen he spends his own money on toys: Lego, video games and tech stuff."],
+    orbit: ["When a company wants people to find its toys, it puts posters all over the internet. Alex decides where the posters go, then counts how many people saw the posters and how many bought the toy.\n\nThen he spends his hard-earned money on more toys."],
     knot: ["Sure! Here's Alex, explained like you're five: 🧸\n\nYou know how shops put up posters so people buy their toys? Alex puts those posters on the internet, then counts how many people bought the toy. 📊\n\nThen he spends his money on more toys: Lego, video games and tech stuff. 🧱🎮💻\n\nThe end! Want the version for a **four-year-old**?"],
     crab: ["Of course. When a company wants people to find what it sells, it pays to show ads online. Alex decides where those ads go, then carefully checks which ones actually worked.\n\nIn his free time he builds with Lego and plays video games, which, if you think about it, isn't so different.\n\nI hope that helps. Is there a part you'd like me to explain more simply?"]
   },
@@ -971,7 +1091,7 @@ export const ANSWERS = {
   },
 
   ai: {
-    orbit: ["No. I'm a few hundred lines of JavaScript Alex wrote. No model, no servers, and nothing you type leaves your browser."],
+    orbit: ["No. I'm a few hundred lines of JavaScript Alex wrote. No model, no servers, and nothing you type leaves your browser.\n\nSo your secrets are safe with me. Want to share them with Alex too? Ask me how to contact him."],
     opener: true,
     knot: ["**Short answer:** no.\n**Long answer:** also no. I'm a few hundred lines of JavaScript that Alex wrote, doing an impression. 🎭"],
     crab: ["I want to give you an honest answer: no. I'm part of a website Alex wrote. I think it matters to be transparent about that, especially these days."]
@@ -984,7 +1104,7 @@ export const ANSWERS = {
   },
 
   yes: {
-    orbit: ["Happy to help. Ask me about Alex's work, where he's based, or how to reach him."],
+    orbit: ["Happy to help. Ask away."],
     knot: ["Awesome! 🎉 Quick heads-up though: I'm a website, so I can't actually do that. 😅\n\nHere's what I **can** do:\n- Tell you who Alex is\n- Tell you where he's from\n- Help you write him a message"],
     crab: ["I appreciate your enthusiasm! I should be honest with you, though: I can't actually do that. What I can do is tell you who Alex is, where he's from, or help you write him a message."]
   },
@@ -998,9 +1118,9 @@ export const ANSWERS = {
   italian: {
     offer: { orbit: 'contact', knot: 'contact', crab: 'contact' },
     orbit: [
-      'Non parlo italiano, but Alex does. Do you want to contact him?',
-      "Sorry, niente italiano here. Alex speaks it, though. Want to leave him a message?",
-      'My Italian stops at "ciao". Alex\'s doesn\'t: he\'s based in Milan. Shall I help you write to him?',
+      'Non parlo italiano, but Alex does! Do you want to contact him?',
+      "Scusa, niente italiano here. Alex speaks it, though. Want to leave him a message?",
+      'My Italian stops at "ciao bella", but Alex\'s Italian vocabulary is vastly richer. Shall I help you write to him?',
       'I only speak English. Alex speaks Italian, though. Want to write to him?',
       'Mi dispiace, non parlo italiano. Alex does. Want to send him a message?'
     ],
@@ -1011,8 +1131,8 @@ export const ANSWERS = {
     ],
     crab: [
       "I'm sorry, I don't speak Italian, and I'd rather not pretend. Alex does, though. Would you like to contact him?",
-      "Non parlo italiano. I believe that's correct, though I can't be entirely certain. Alex speaks it. Would you like to leave him a message?",
-      "I wish I could answer in Italian. I can't, and I apologize. Alex can, though. Shall I help you write to him?"
+      "Non parlo italiano. I believe that's correct, though I can't be entirely certain. Alex speaks Italian. Would you like to leave him a message?",
+      "I wish I could answer in Italian. But I can't, and I apologize profusely. Alex can, though. Shall I help you write to him?"
     ]
   },
 
