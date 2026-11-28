@@ -233,6 +233,25 @@ export const EXAMPLES = {
     'Why should I hire Alex?', 'why should i pick him', 'what makes him special', 'what sets him apart', 'is he any good',
     'sell him to me', 'give me the elevator pitch', 'why him and not someone else'
   ],
+  aipipeline: [
+    'How does he use AI for analysis?', 'does he use ai for data analysis', 'has he connected claude to google ads',
+    'does he use mcp servers', 'how does claude help him analyze campaigns', 'does he use ai to analyze ad data',
+    'how does he decide where the budget goes', 'why did signups drop', 'how does he spot creative fatigue',
+    'which channel brings the most valuable customers', 'can he trace where a customer came from',
+    'how does he find bottlenecks and inefficiencies', 'which partners and segments perform best'
+  ],
+  character: [
+    'What is he like to work with?', 'how would colleagues describe him', 'what is his personality like',
+    'is he a team player', 'what kind of person is he', 'is he skeptical'
+  ],
+  saying: [
+    "What's his favorite saying?", 'does he have a motto', 'what is his life philosophy', 'any catchphrase',
+    'what does he always say'
+  ],
+  early: [
+    'Does he like early-stage startups?', 'does he like being first', 'would he join at the ground floor',
+    'does he like startups', 'is he an early employee type'
+  ],
   weakness: [
     'What are his weaknesses?', 'what is he bad at', 'what are his flaws', 'what is the catch', 'what is wrong with him',
     'where does he struggle'
